@@ -1,0 +1,7 @@
+outils/
+captures/
+src/
+img/_non-utilisees/
+recherche-[abc].md
+.DS_Store
+*.bak*
