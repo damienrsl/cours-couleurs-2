@@ -375,8 +375,8 @@
     }
    ],
    "chiffre": {
-    "v": "1 réglage",
-    "t": "la valeur, clair ou foncé, décide à elle seule si une tenue a de la structure. La teinte vient après."
+    "v": "1",
+    "t": "réglage : la valeur, clair ou foncé, décide à elle seule si une tenue a de la structure. La teinte vient après."
    },
    "paras": [
     "Prends une photo de ta tenue et passe-la en noir et blanc. S'il reste des zones nettes, claires et foncées, la tenue a de la structure. Si tout devient un gris uniforme, elle est plate, quelles que soient ses couleurs. C'est le test du plissement d'yeux (squint test), une technique de blogs de style : le flou fond les détails et fait ressortir les masses claires et sombres.",
@@ -565,8 +565,8 @@
     }
    ],
    "chiffre": {
-    "v": "555→507 nm",
-    "t": "le pic de sensibilité de ton œil glisse vers le bleu-vert quand la lumière baisse : le monde change de palette."
+    "v": "507 nm",
+    "t": "contre 555 nm de jour : le pic de sensibilité de ton œil glisse vers le bleu-vert quand la lumière baisse : le monde change de palette."
    },
    "paras": [
     "Quand la lumière tombe, les cônes lâchent et les bâtonnets prennent le relais. Leur pic de sensibilité est à 507 nm, dans le bleu-vert, contre 555 nm pour les cônes en plein jour. Résultat : les rouges s'assombrissent jusqu'au noir, les bleus et les verts paraissent relativement plus clairs. C'est l'effet Purkinje, décrit par le physiologiste tchèque Jan Purkyně dans un livre de 1825 : un géranium rouge vif le jour devient presque noir au crépuscule.",
@@ -836,8 +836,8 @@
     }
    ],
    "chiffre": {
-    "v": "2 couleurs",
-    "t": "dans une soie changeante : une chaîne d'une couleur, une trame d'une autre, et le tissu en montre deux selon l'angle."
+    "v": "2",
+    "t": "couleurs dans une soie changeante : une chaîne d'une couleur, une trame d'une autre, et le tissu en montre deux selon l'angle."
    },
    "paras": [
     "Une surface mate diffuse la lumière dans tous les sens : la couleur paraît pleine, sans reflet. Une surface brillante renvoie une partie de la lumière en reflet, de la couleur de la lumière et non du tissu : le satin paraît donc plus clair par endroits et change avec l'angle. Regarde le duo ci-dessus : la même soie bleue a un dos mat et une face satin, et l'œil lit deux bleus. Même teinture, pas la même couleur à l'œil.",
@@ -915,8 +915,8 @@
    "titre": "Tenues",
    "accroche": "La méthode, en cinq gestes, pour composer sans y penser.",
    "chiffre": {
-    "v": "3 couleurs",
-    "t": "au plus, neutres non compris. Au-delà, l'œil ne sait plus où regarder."
+    "v": "3",
+    "t": "couleurs au plus, neutres non compris. Au-delà, l'œil ne sait plus où regarder."
    },
    "paras": [
     "Commence par l'ancre : la plus grande surface (manteau, pantalon), dans un neutre. Marine, gris, noir, camel, olive. Elle fixe la valeur générale de la tenue, claire ou foncée. Tout le reste se décide par rapport à elle.",
@@ -1117,8 +1117,8 @@
    "titre": "Test",
    "accroche": "Cinq gestes de trente secondes pour ne plus te tromper de couleur, en boutique, sur Vinted ou sur le tournage.",
    "chiffre": {
-    "v": "5 gestes",
-    "t": "trente secondes chacun, aucun matériel, à faire avant de payer ou avant de publier."
+    "v": "5",
+    "t": "gestes trente secondes chacun, aucun matériel, à faire avant de payer ou avant de publier."
    },
    "paras": [
     "Tu as la physique, les mots et la méthode. Voici ce que tu fais, concrètement, avec une pièce dans les mains. Les cinq gestes ci-dessous valent pour un achat comme pour une vente.",
