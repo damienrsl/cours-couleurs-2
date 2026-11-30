@@ -143,33 +143,33 @@
     {
      "q": "Quelle est l'anomalie de vision des couleurs la plus fréquente ?",
      "options": [
-      "La vision en noir et blanc",
       "La déutéranomalie (vert et rouge rapprochés)",
+      "La vision en noir et blanc",
       "La tritanomalie (bleu et jaune)"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La déutéranomalie, environ 5 % des hommes. La vision en noir et blanc est rarissime.",
      "ko": "Non : la déutéranomalie, un cône M décalé, chez environ 5 % des hommes."
     },
     {
      "q": "Quel est l'intrus ?",
      "options": [
+      "Cône J (jaune)",
       "Cône S (bleu)",
-      "Cône M (vert)",
-      "Cône J (jaune)"
+      "Cône M (vert)"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Il n'existe pas de cône jaune : le jaune naît quand les cônes L et M sont stimulés à égalité.",
      "ko": "Non : l'intrus est le cône J. Ton œil a des cônes S, M et L, et fabrique le jaune avec L et M."
     },
     {
      "q": "Environ combien d'hommes d'ascendance européenne ont une vision rouge-vert différente ?",
      "options": [
+      "1 sur 1 000",
       "1 sur 12",
-      "1 sur 100",
-      "1 sur 1 000"
+      "1 sur 100"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Environ 1 sur 12 (8 %) selon le NEI et Birch. Chez les femmes, 1 sur 200 à 250.",
      "ko": "Plus que ça : environ 1 homme sur 12, soit 8 %."
     }
@@ -256,11 +256,11 @@
     {
      "q": "Quel est l'intrus parmi les primaires de la lumière (un écran) ?",
      "options": [
+      "Jaune",
       "Rouge",
-      "Vert",
-      "Jaune"
+      "Vert"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le jaune : les primaires de la lumière sont rouge, vert et bleu. Le jaune est une primaire de la matière (cyan, magenta, jaune).",
      "ko": "Non : l'intrus est le jaune. Un écran additionne du rouge, du vert et du bleu."
     }
@@ -326,9 +326,9 @@
     {
      "q": "Jean indigo et cuir cognac : quel type d'accord ?",
      "options": [
-      "Analogue",
+      "Camaïeu",
       "Complémentaire adouci",
-      "Camaïeu"
+      "Analogue"
      ],
      "bonne": 1,
      "ok": "Bleu et orange sont face à face sur la roue ; le cognac est un orange désaturé, donc l'accord vibre sans crier.",
@@ -338,10 +338,10 @@
      "q": "Lequel de ces accords est un camaïeu ?",
      "options": [
       "Jean indigo et cuir cognac",
-      "Trois bleus, du clair au foncé",
-      "Marine et bonnet orange"
+      "Marine et bonnet orange",
+      "Trois bleus, du clair au foncé"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Une seule teinte (le bleu), trois valeurs : c'est la définition du camaïeu.",
      "ko": "Non : le camaïeu garde une seule teinte et fait varier la valeur, du clair au foncé."
     },
@@ -411,11 +411,11 @@
     {
      "q": "Que vérifie le test en noir et blanc d'une tenue ?",
      "options": [
-      "La teinte",
+      "La valeur",
       "La saturation",
-      "La valeur"
+      "La teinte"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Seule la valeur (clair ou foncé) survit au noir et blanc : c'est elle qui donne la structure.",
      "ko": "Non : le noir et blanc efface teinte et saturation, il ne reste que la valeur."
     },
@@ -432,9 +432,9 @@
     {
      "q": "Un rouge et un vert paraissent identiques en noir et blanc. Qu'ont-ils en commun ?",
      "options": [
-      "La teinte",
+      "La saturation",
       "La valeur",
-      "La saturation"
+      "La teinte"
      ],
      "bonne": 1,
      "ok": "La valeur : ils sont aussi clairs (ou aussi foncés) l'un que l'autre. C'est pour ça qu'ils se confondent quand la couleur disparaît.",
@@ -516,22 +516,22 @@
     {
      "q": "Deux t-shirts identiques en magasin, différents au soleil. Le mot ?",
      "options": [
-      "Métamérisme",
       "Constance des couleurs",
-      "Effet Purkinje"
+      "Effet Purkinje",
+      "Métamérisme"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Le métamérisme : deux colorants différents qui se ressemblent sous une lumière et plus sous une autre.",
      "ko": "Non : c'est le métamérisme. La constance, c'est ton cerveau qui corrige ; Purkinje, c'est la nuit."
     },
     {
      "q": "Laquelle de ces lumières est la plus orangée ?",
      "options": [
+      "Un ciel couvert (6 500 K)",
       "Une bougie (environ 1 850 K)",
-      "Le soleil de midi (5 500 K)",
-      "Un ciel couvert (6 500 K)"
+      "Le soleil de midi (5 500 K)"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "La bougie : plus le chiffre en kelvins est bas, plus la lumière est orangée.",
      "ko": "Non : la bougie, vers 1 850 K. Plus la température est haute, plus la lumière tire vers le bleu."
     },
@@ -602,21 +602,21 @@
      "q": "Au crépuscule, quelle couleur s'éteint la première ?",
      "options": [
       "Le bleu",
-      "Le rouge",
-      "Le blanc"
+      "Le blanc",
+      "Le rouge"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le rouge : les bâtonnets y sont presque aveugles. C'est l'effet Purkinje.",
      "ko": "Non : le rouge. Les bâtonnets, qui prennent le relais, ne le voient presque pas."
     },
     {
      "q": "Quelle lampe rend le moins bien les couleurs ?",
      "options": [
+      "Une lampe à sodium basse pression",
       "Une LED blanche",
-      "Une lampe à sodium haute pression",
-      "Une lampe à sodium basse pression"
+      "Une lampe à sodium haute pression"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "Le sodium basse pression : presque toute sa lumière est à 589 nm, son IRC est négatif (environ -44). Aucun rendu de couleur possible.",
      "ko": "Non : le sodium basse pression, IRC d'environ -44. Le haute pression est à 24, une LED blanche à 80 et plus."
     },
@@ -695,21 +695,21 @@
      "q": "Pourquoi le cœur d'un fil de denim brut est-il blanc ?",
      "options": [
       "Le coton est blanchi après teinture",
-      "L'indigo ne teint que la périphérie du fil",
-      "On ajoute un fil blanc au tissage"
+      "On ajoute un fil blanc au tissage",
+      "L'indigo ne teint que la périphérie du fil"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "La teinture en anneau : l'indigo reste en surface, et l'usure découvre le blanc.",
      "ko": "Non : l'indigo ne pénètre pas le fil, il reste en anneau. L'usure révèle le cœur blanc."
     },
     {
      "q": "Quel colorant est un colorant de cuve (insoluble, rendu soluble puis réoxydé) ?",
      "options": [
-      "Les colorants dispersés du polyester",
       "L'indigo",
-      "Les colorants acides de la laine"
+      "Les colorants acides de la laine",
+      "Les colorants dispersés du polyester"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "L'indigo : on le rend soluble dans un bain, le fil s'en imprègne, puis l'air l'oxyde et le fixe.",
      "ko": "Non : c'est l'indigo, le colorant de cuve par excellence. Les dispersés teignent le polyester, les acides la laine."
     },
@@ -787,11 +787,11 @@
     {
      "q": "Pourquoi un t-shirt blanc neuf brille sous la lumière noire ?",
      "options": [
-      "Le coton est fluorescent",
       "Les azurants optiques réémettent l'UV en bleu",
+      "Le coton est fluorescent",
       "La sueur réagit à l'UV"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Les azurants absorbent l'UV et renvoient du bleu : plus blanc que blanc, et lumineux en boîte.",
      "ko": "Non : ce sont les azurants optiques, ajoutés au tissu et à la lessive, qui transforment l'UV en bleu visible."
     },
@@ -808,11 +808,11 @@
     {
      "q": "Que mesure le test ISO 105-X12 ?",
      "options": [
+      "La solidité au lavage à 40 °C",
       "La solidité au frottement, à sec et à l'humide",
-      "La solidité à la lumière",
-      "La solidité au lavage à 40 °C"
+      "La solidité à la lumière"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le frottement (crocking) : ce qui se dépose sur un tissu blanc, à sec puis à l'humide. Les bleus de 1 à 8 mesurent la lumière.",
      "ko": "Non : l'ISO 105-X12 note le frottement, à sec puis à l'humide. La lumière se note sur l'échelle des bleus."
     }
@@ -880,11 +880,11 @@
     {
      "q": "Pourquoi un velours noir paraît-il plus noir qu'un coton noir ?",
      "options": [
+      "Il est tissé plus serré",
       "Il reçoit plus de teinture",
-      "Ses fibres dressées piègent la lumière",
-      "Il est tissé plus serré"
+      "Ses fibres dressées piègent la lumière"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "La lumière entre entre les fibres et n'en ressort pas : moins de lumière, plus de noir.",
      "ko": "Non : ce sont ses fibres dressées qui piègent la lumière. Même bain, autre surface."
     },
@@ -981,11 +981,11 @@
     {
      "q": "Combien de couleurs, neutres non compris, dans une tenue qui tient ?",
      "options": [
-      "Une ou deux, trois au plus",
+      "Autant que tu veux si elles sont vives",
       "Quatre ou cinq",
-      "Autant que tu veux si elles sont vives"
+      "Une ou deux, trois au plus"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Trois au plus. Au-delà, l'œil cherche où se poser et ne trouve pas.",
      "ko": "Non : trois au plus. Les neutres portent, les couleurs parlent, et une seule parle fort."
     },
@@ -1002,11 +1002,11 @@
     {
      "q": "À quel prix s'attendre pour une séance d'analyse colorimétrique à Séoul ?",
      "options": [
+      "Environ 1 500 dollars",
       "10 à 20 dollars",
-      "80 à 160 dollars",
-      "Environ 1 500 dollars"
+      "80 à 160 dollars"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "80 à 160 dollars selon Time (2023), contre 545 dollars pour trois heures chez House of Colour à Brooklyn.",
      "ko": "Non : environ 80 à 160 dollars à Séoul, et jusqu'à 545 dollars à Brooklyn."
     }
@@ -1103,11 +1103,11 @@
     {
      "q": "D'où vient le mot kaki ?",
      "options": [
-      "Du persan khāk, « terre »",
       "De l'anglais key, « clé »",
+      "Du persan khāk, « terre »",
       "Du japonais kaki, un fruit"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Du persan khāk, « terre » : l'uniforme du Corps of Guides, en Inde, en 1848, était couleur de terre.",
      "ko": "Non : du persan khāk, « terre ». Le mot est entré en anglais par l'armée des Indes."
     }
@@ -1197,44 +1197,44 @@
     {
      "q": "Quel mot désigne le clair ou le foncé d'une couleur ?",
      "options": [
-      "La teinte",
+      "La valeur",
       "La saturation",
-      "La valeur"
+      "La teinte"
      ],
-     "bonne": 2,
+     "bonne": 0,
      "ok": "La valeur. C'est elle qui survit au noir et blanc.",
      "ko": "Non : la valeur. La teinte est la famille, la saturation la pureté."
     },
     {
      "q": "À quelle longueur d'onde ton œil est-il le plus sensible la nuit ?",
      "options": [
+      "620 nm, le rouge",
       "555 nm, le vert-jaune",
-      "507 nm, le bleu-vert",
-      "620 nm, le rouge"
+      "507 nm, le bleu-vert"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "507 nm : les bâtonnets prennent le relais, et le rouge s'éteint.",
      "ko": "Non : 507 nm, le pic des bâtonnets. 555 nm, c'est le pic de jour."
     },
     {
      "q": "Un piéton en vêtements sombres est vu à environ…",
      "options": [
-      "20 à 25 m",
       "60 à 80 m",
+      "20 à 25 m",
       "150 m"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "20 à 25 mètres. Le rétroréfléchissant porte à 140 ou 150 mètres.",
      "ko": "Non : 20 à 25 mètres seulement. Le clair double la distance, le rétroréfléchissant la multiplie par six."
     },
     {
      "q": "Pourquoi un noir vire-t-il au brun avec le temps ?",
      "options": [
-      "Le coton jaunit",
       "Un des colorants du mélange part avant les autres",
-      "La lessive dépose du brun"
+      "La lessive dépose du brun",
+      "Le coton jaunit"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Un noir est un mélange ; quand le bleu lâche, il reste du brun.",
      "ko": "Non : le noir est un mélange de colorants, et ils ne résistent pas pareil. Le bleu part, le brun reste."
     },
@@ -1253,5 +1253,6 @@
   }
  ],
  "credits_titre": "Sources : NASA, Royal Society (Newton, 1672), Curcio et al. 1990, Pointer et Attridge 1998, Birch 2012 et NEI (daltonisme), Lafer-Sousa, Hermann et Conway 2015 (Current Biology), Wallisch 2017, Adelson 1995, Chevreul (Gobelins), AFE, Cerema et ADEME (éclairage public 2024), polices belge et luxembourgeoise, BPA, UMTRI, 3M, EN ISO 20471, université de Leeds et P&G 2020 (Dyes and Pigments), ISO 105, Consumer Reports et Which?, Skin Cancer Foundation, BASF (indigo 1897), Friedländer 1908 via Jacoby (pourpre), Science Museum (Perkin), bibliothèque métropolitaine de Tokyo (Edo), Tokyo 2020, Thompson et Mikellidou 2011, Perrett et Sprengelmeyer 2021, Time et Bloomberg 2023 (colorimétrie en Corée), Lyst, Pantone, Jo Paoletti, Met et Rijksmuseum (YSL 1965), aide Vinted, Kohl's (lab dip), Wikipédia. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-couleurs-2/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, libres de droits : les crédits sont sous chaque image, et les deux versions retouchées (noir et blanc, recadrages) sont signalées.",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
